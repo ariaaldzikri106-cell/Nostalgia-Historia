@@ -204,11 +204,87 @@
     <script>
         // Data Arsip Default
         const defaultStories = [
-            { id: 1, title: "Peletakan Batu Pertama Jalur Kereta Api Jawa", year: 1864, era: "1800s", desc: "Tanggal 21 Mei 1864 menjadi tonggak sejarah yang amat krusial bagi peradaban transportasi di Nusantara. Pada hari itu, Gubernur Jenderal Hindia Belanda, Baron Sloet van de Beele, secara resmi memimpin upacara peletakan batu pertama pembangunan jalur kereta api pertama di Jawa yang berlokasi di Kemijen, Semarang. Proyek monumental ini dikerjakan oleh perusahaan kereta api swasta Nederlandsch-Indische Spoorweg Maatschappij (NIS) dengan tujuan awal menghubungkan Semarang, Kedungjati, Tuntang, hingga Ambarawa dan berlanjut ke Solo serta Yogyakarta. Langkah ini tidak hanya menandai dimulainya era modernisasi angkutan darat di tanah air, tetapi juga meretas jalan bagi pengangkutan komoditas perkebunan dan mobilisasi militer yang jauh lebih cepat dan efisien di wilayah pedalaman Jawa.", img: "https://static.republika.co.id/uploads/images/inpicture_slide/pembangunan-jalur-kereta-api-di-pulau-jawa-_130617075923-569.jpg" },
-            { id: 2, title: "Arsitektur Kolonial & Rawa Pening", year: 1912, era: "1900s", desc: "Stasiun Tuntang menjadi titik transit strategis bagi komoditas perkebunan sekaligus primadona panorama alam karena lokasinya yang berdampingan langsung dengan Rawa Pening.", img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" },
-            { id: 3, title: "Masa Pendudukan & Operasional Darurat", year: 1942, era: "2000s", desc: "Di bawah kendali militer Jepang, jalur dan stasiun difungsikan untuk mobilisasi logistik dan militer strategis di wilayah pedalaman Jawa Tengah.", img: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" },
-            { id: 4, title: "Era Keemasan Angkutan Kayu & Penumpang", year: 1975, era: "2010s", desc: "Kereta uap dan diesel lokal rutin melayani mobilitas warga lokal serta pengangkutan hasil bumi sebelum perlahan beralih ke moda jalan raya.", img: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80" },
-            { id: 5, title: "Revitalisasi Wisata Sejarah Modern", year: 2020, era: "2010 - Sekarang", desc: "Stasiun Tuntang bertransformasi menjadi ikon wisata sejarah kereta api antik dan destinasi edukasi heritage terpadu di Kabupaten Semarang.", img: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" }
+           const defaultStories = [
+            { 
+                id: 1, 
+                title: "Awal Pembangunan Jalur Rel", 
+                year: 1864, 
+                era: "1800s", 
+                desc: "Gubernur Jenderal Hindia Belanda, L.A.J. Baron Sloet van de Beele, memimpin peletakan batu pertama pembangunan jalur kereta api pertama di Jawa yang menghubungkan Semarang hingga Yogyakarta termasuk Tuntang.", 
+                img: "" 
+            },
+            { 
+                id: 2, 
+                title: "Pembukaan Resmi Stasiun Tuntang", 
+                year: 1873, 
+                era: "1800s", 
+                desc: "Stasiun Tuntang resmi beroperasi di bawah naungan Nederlandsch-Indische Spoorweg Maatschappij (NIS) sebagai titik transit pengangkutan kopi, gula, dan karet.", 
+                img: "" 
+            },
+            { 
+                id: 3, 
+                title: "Peran Strategis Logistik Era Kolonial", 
+                year: 1942, 
+                era: "1900s", 
+                desc: "Lokasi Stasiun Tuntang yang berdekatan dengan benteng militer Ambarawa menjadikannya jalur vital mobilisasi pasukan dan logistik militer Belanda maupun Jepang.", 
+                img: "" 
+            },
+            { 
+                id: 4, 
+                title: "Penutupan Jalur Reguler", 
+                year: 1976, 
+                era: "1900s", 
+                desc: "Seiring pesatnya transportasi jalan raya, PJKA resmi menutup operasional jalur penumpang reguler Kedungjati–Tuntang–Ambarawa–Secang.", 
+                img: "" 
+            },
+            { 
+                id: 5, 
+                title: "Penetapan Sebagai Bagian Museum Kereta Api", 
+                year: 1978, 
+                era: "1900s", 
+                desc: "Stasiun Tuntang diintegrasikan ke dalam kawasan pelestarian Museum Kereta Api Ambarawa untuk mempertahankan nilai sejarah arsitekturnya.", 
+                img: "" 
+            },
+            { 
+                id: 6, 
+                title: "Penghentian Sementara Kereta Wisata", 
+                year: 2002, 
+                era: "2000s", 
+                desc: "Kereta api wisata di jalur Ambarawa–Tuntang terpaksa dihentikan sementara akibat penurunan kondisi infrastruktur rel dan sarana kereta.", 
+                img: "" 
+            },
+            { 
+                id: 7, 
+                title: "Pembenahan dan Rehabilitasi Aset", 
+                year: 2009, 
+                era: "2000s", 
+                desc: "PT Kereta Api Indonesia (Persero) mulai melakukan inventarisasi dan perbaikan bertahap terhadap bangunan Stasiun Tuntang dan jalur rel.", 
+                img: "" 
+            },
+            { 
+                id: 8, 
+                title: "Reaktivasi Kereta Api Wisata", 
+                year: 2014, 
+                era: "2010s", 
+                desc: "Jalur kereta wisata Ambarawa–Tuntang beroperasi kembali dengan kereta wisata diesel vintage dan kereta uap berlatar pemandangan Rawa Pening.", 
+                img: "" 
+            },
+            { 
+                id: 9, 
+                title: "Proyek Reaktivasi Kedungjati–Tuntang", 
+                year: 2015, 
+                era: "2010s", 
+                desc: "Kementerian Perhubungan merencanakan dan memulai proyek reaktivasi jalur Kedungjati–Tuntang untuk memperkuat konektivitas rel di Jawa Tengah.", 
+                img: "" 
+            },
+            { 
+                id: 10, 
+                title: "Destinasi Wisata Sejarah dan Edukasi", 
+                year: 2023, 
+                era: "2010 - Sekarang", 
+                desc: "Stasiun Tuntang aktif melayani kereta wisata relasi Ambarawa–Tuntang PP dan menjadi tujuan populer wisatawan dengan arsitektur gaya Indische.", 
+                img: "" 
+            }
         ];
 
         let stories = JSON.parse(localStorage.getItem('tuntang_stories')) || defaultStories;

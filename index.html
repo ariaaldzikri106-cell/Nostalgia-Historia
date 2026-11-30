@@ -340,13 +340,29 @@
             alert("Mode PPT Interaktif sedang disiapkan pada pembaruan berikutnya!");
         }
 
-        function openAddStoryModal() {
+      function openAddStoryModal() {
             const title = prompt("Judul Cerita Baru:");
             if (!title) return;
-            const year = prompt("Tahun (contoh: 1920):", "1920");
+            const yearStr = prompt("Tahun (contoh: 1866 atau 2003):", "2020");
+            const year = parseInt(yearStr);
             const desc = prompt("Deskripsi singkat sejarah:");
+            
             if (title && year && desc) {
-                stories.push({ id: Date.now(), title, year: parseInt(year), era: "1900s", desc, img: "" });
+                // Menentukan era secara otomatis berdasarkan tahun yang diinput
+                let calculatedEra = "1900s";
+                if (year >= 1800 && year <= 1899) {
+                    calculatedEra = "1800s";
+                } else if (year >= 1900 && year <= 1999) {
+                    calculatedEra = "1900s";
+                } else if (year >= 2000 && year <= 2009) {
+                    calculatedEra = "2000s";
+                } else if (year >= 2010 && year <= 2019) {
+                    calculatedEra = "2010s";
+                } else if (year >= 2020) {
+                    calculatedEra = "2010 - Sekarang";
+                }
+
+                stories.push({ id: Date.now(), title, year: year, era: calculatedEra, desc, img: "" });
                 localStorage.setItem('tuntang_stories', JSON.stringify(stories));
                 renderStories();
             }
